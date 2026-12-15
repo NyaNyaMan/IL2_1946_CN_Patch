@@ -1,0 +1,10 @@
+build/
+dist/
+**/__pycache__/
+*.pyc
+*.pyo
+*.spec
+*.zhtmp
+tools/extract_clean_data.py
+.DS_Store
+Thumbs.db

@@ -1,0 +1,435 @@
+{
+  "campaignsDU1.dat": {
+    "title": "* 荷兰皇家空军",
+    "description": "面向太平洋战区荷兰皇家空军（东印度群岛航空队）飞行员的动态战役。",
+    "theaters": {
+      "Singapore2": "新加坡，1942年1月"
+    }
+  },
+  "campaignsDeB.dat": {
+    "title": "* He-111 轰炸机",
+    "description": "面向德国空军 He-111 中型轰炸机飞行员的动态战役。",
+    "theaters": {
+      "Lvov41H": "利沃夫，1941年",
+      "BarbarossaH": "斯摩棱斯克，1941年",
+      "TyphoonH": "莫斯科，1941—1942年",
+      "Crimea42": "克里米亚，1942年",
+      "Kuban42": "库班，1942年",
+      "Stalingrad": "斯大林格勒",
+      "Kuban43": "库班，1943年",
+      "Kursk": "库尔斯克",
+      "Crimea44": "克里米亚，1944年",
+      "Bagration": "斯摩棱斯克，1944年",
+      "Lvov44": "利沃夫，1944年",
+      "Berlin": "柏林"
+    }
+  },
+  "campaignsDeC.dat": {
+    "title": "* 战斗机（中央战线）",
+    "description": "面向德国空军“中央”集团军群战斗机飞行员的动态战役。",
+    "theaters": {
+      "Lvov41": "巴巴罗萨行动打响",
+      "Barbarossa": "斯摩棱斯克，1941年",
+      "Typhoon": "莫斯科，1941—1942年",
+      "Rzhev42": "勒热夫，1942—1943年",
+      "Kursk": "库尔斯克",
+      "Bagration": "斯摩棱斯克，1944年",
+      "Lvov44": "利沃夫，1944年",
+      "Berlin": "柏林"
+    }
+  },
+  "campaignsDeF.dat": {
+    "title": "* 战斗机（南线）",
+    "description": "面向德国空军“南方”集团军群战斗机飞行员的动态战役。",
+    "theaters": {
+      "Crimea41": "克里米亚，1941年",
+      "Crimea42": "克里米亚，1942年",
+      "Kuban42": "库班，1942年",
+      "Stalingrad": "斯大林格勒",
+      "Kuban43": "库班，1943年",
+      "Prokhorovka": "普罗霍罗夫卡，1943年",
+      "Kubanlate43": "撤离库班",
+      "Crimea44": "克里米亚，1944年",
+      "Lvov44": "利沃夫，1944年",
+      "Balaton": "巴拉顿湖"
+    }
+  },
+  "campaignsDeL.dat": {
+    "title": "* 战斗轰炸机（JABO）",
+    "description": "面向德国空军战斗轰炸机飞行员的动态战役。",
+    "theaters": {
+      "Lvov41": "利沃夫，1941年",
+      "Barbarossa": "斯摩棱斯克，1941年",
+      "Typhoon": "莫斯科，1941—1942年",
+      "Crimea42": "克里米亚，1942年",
+      "Kuban42": "库班，1942年",
+      "Stalingrad": "斯大林格勒",
+      "Kuban43": "库班，1943年",
+      "Kursk": "库尔斯克",
+      "Crimea44": "克里米亚，1944年",
+      "Bagration": "斯摩棱斯克，1944年",
+      "Lvov44": "利沃夫，1944年",
+      "Berlin": "柏林"
+    }
+  },
+  "campaignsDeN.dat": {
+    "title": "* 战斗机（北线）",
+    "description": "面向德国空军“北方”集团军群战斗机飞行员的动态战役。",
+    "theaters": {
+      "Leningrad41": "塔林与列宁格勒，1941年",
+      "Leningrad42": "列宁格勒，1942年",
+      "Leningrad43": "列宁格勒，1943年",
+      "Leningrad44": "列宁格勒，1944年",
+      "Berlin": "柏林，1945年"
+    }
+  },
+  "campaignsDeS.dat": {
+    "title": "* 斯图卡俯冲轰炸机",
+    "description": "面向德国空军斯图卡俯冲轰炸机飞行员的动态战役。",
+    "theaters": {
+      "Lvov41": "利沃夫，1941年",
+      "Barbarossa": "斯摩棱斯克，1941年",
+      "Leningrad41": "列宁格勒，1941年",
+      "Crimea42": "克里米亚，1942年",
+      "Kuban42": "库班，1942年",
+      "Stalingrad": "斯大林格勒",
+      "Kuban43": "库班，1943年",
+      "Kursk": "库尔斯克",
+      "Kubanlate43": "撤出高加索",
+      "Crimea44": "克里米亚，1944年",
+      "Bagration": "斯摩棱斯克，1944年",
+      "Lvov44": "利沃夫，1944年",
+      "Berlin": "柏林"
+    }
+  },
+  "campaignsDeT.dat": {
+    "title": "* Ta-152 战斗机",
+    "description": "面向德国空军 Ta-152 高空截击机飞行员的动态战役。",
+    "theaters": {
+      "Berlin": "柏林"
+    }
+  },
+  "campaignsDeZ.dat": {
+    "title": "* Bf-110 驱逐机",
+    "description": "面向德国空军 Bf-110 重型战斗机飞行员的动态战役。",
+    "theaters": {
+      "Kuban43": "库班，1943年",
+      "Kursk": "库尔斯克",
+      "Kubanlate43": "撤出高加索"
+    }
+  },
+  "campaignsFiF.dat": {
+    "title": "* 战斗机",
+    "description": "面向芬兰空军战斗机飞行员的动态战役。",
+    "theaters": {
+      "Finland41": "继续战争，1941年",
+      "Leningrad42": "继续战争，1942年",
+      "Leningrad43": "继续战争，1943年",
+      "Leningrad44": "继续战争，1944年"
+    }
+  },
+  "campaignsFrA.dat": {
+    "title": "* “诺曼底-涅曼”航空团",
+    "description": "面向自由法国“诺曼底-涅曼”航空团飞行员的动态战役。",
+    "theaters": {
+      "Rzhev42": "勒热夫，1942年",
+      "Kursk": "库尔斯克，1943年",
+      "Bagration": "斯摩棱斯克，1944年",
+      "Berlin": "柏林"
+    }
+  },
+  "campaignsGB1.dat": {
+    "title": "* 英国皇家空军远东司令部",
+    "description": "面向太平洋战区英国皇家空军飞行员的动态战役。",
+    "theaters": {
+      "Singapore2": "新加坡，1942年1月"
+    }
+  },
+  "campaignsHuF.dat": {
+    "title": "* 战斗机",
+    "description": "面向匈牙利皇家空军战斗机飞行员的动态战役。",
+    "theaters": {
+      "Prokhorovka": "普罗霍罗夫卡，1943年",
+      "Lvov44": "利沃夫，1944年",
+      "Balaton": "巴拉顿湖，1945年"
+    }
+  },
+  "campaignsIN1.dat": {
+    "title": "* 日本帝国海军战斗机",
+    "description": "面向日本帝国海军战斗机飞行员的动态战役。",
+    "theaters": {
+      "Hawaii": "珍珠港，1941年12月",
+      "Wake": "威克岛，1941年12月",
+      "CoralSea": "珊瑚海，1942年5月",
+      "Midway": "中途岛，1942年6月",
+      "SantaCruz": "圣克鲁斯，1942年10月",
+      "Marianas1": "马里亚纳群岛，1944年6月",
+      "Palau": "帕劳，1944年9月",
+      "Iwo": "硫磺岛，1945年2月",
+      "Okinawa": "冲绳，1945年4月"
+    }
+  },
+  "campaignsIN2.dat": {
+    "title": "* 日本帝国海军轰炸机",
+    "description": "面向日本帝国海军舰载轰炸机与鱼雷机飞行员的动态战役。",
+    "theaters": {
+      "Hawaii": "珍珠港，1941年12月",
+      "Wake": "威克岛，1941年12月",
+      "CoralSea": "珊瑚海，1942年5月",
+      "Midway": "中途岛，1942年6月",
+      "SantaCruz": "圣克鲁斯，1942年10月"
+    }
+  },
+  "campaignsIN3.dat": {
+    "title": "* 二式水上战斗机",
+    "description": "面向日本帝国海军二式水战飞行员的动态战役。",
+    "theaters": {
+      "Guadal1": "图拉吉岛，1942年6月",
+      "Tarawa": "塔拉瓦，1943年11月",
+      "Palau": "帕劳，1944年9月",
+      "Iwo": "硫磺岛，1945年2月",
+      "Okinawa": "冲绳，1945年4月"
+    }
+  },
+  "campaignsIN4.dat": {
+    "title": "* 一式陆上攻击机",
+    "description": "面向日本帝国海军一式陆攻飞行员的动态战役。",
+    "theaters": {
+      "Singapore": "新加坡，1942年1月",
+      "NewGuinea1": "新几内亚，1942年8月",
+      "Tarawa": "塔拉瓦，1943年11月",
+      "Palau": "帕劳，1944年9月",
+      "Iwo": "硫磺岛，1945年2月",
+      "Okinawa": "冲绳，1945年4月"
+    }
+  },
+  "campaignsJAA.dat": {
+    "title": "* 日本帝国陆军战斗机",
+    "description": "面向日本帝国陆军航空兵战斗机飞行员的动态战役。",
+    "theaters": {
+      "Singapore2": "新加坡，1942年1月",
+      "NewGuinea": "新几内亚，1942年8月",
+      "Tarawa": "塔拉瓦，1943年11月",
+      "Palau": "帕劳，1944年9月",
+      "Iwo": "硫磺岛，1945年2月",
+      "Okinawa": "冲绳，1945年4月",
+      "Japan1": "日本本土，1945年6月"
+    }
+  },
+  "campaignsPlF.dat": {
+    "title": "* 战斗机（波兰人民空军）",
+    "description": "面向波兰人民空军（LLWP）战斗机飞行员的动态战役。",
+    "theaters": {
+      "Berlin": "柏林，1945年"
+    }
+  },
+  "campaignsPlS.dat": {
+    "title": "* 强击机（波兰人民空军）",
+    "description": "面向波兰人民空军（LLWP）伊尔-2 强击机飞行员的动态战役。",
+    "theaters": {
+      "Berlin": "柏林，1945年"
+    }
+  },
+  "campaignsRA1.dat": {
+    "title": "* 澳大利亚皇家空军",
+    "description": "面向太平洋战区澳大利亚皇家空军（RAAF）飞行员的动态战役。",
+    "theaters": {
+      "Singapore2": "新加坡，1942年1月",
+      "NewGuinea": "新几内亚，1942年7月"
+    }
+  },
+  "campaignsRNP.dat": {
+    "title": "* 英国皇家海军航空兵",
+    "description": "面向太平洋战区英国皇家海军舰队航空兵飞行员的动态战役。",
+    "theaters": {
+      "Iwo": "硫磺岛，1945年2月",
+      "Chichi": "父岛，1945年3月",
+      "Okinawa": "冲绳，1945年4月",
+      "Japan1": "日本本土，1945年6月"
+    }
+  },
+  "campaignsRZ1.dat": {
+    "title": "* 新西兰皇家空军",
+    "description": "面向太平洋战区新西兰皇家空军（RNZAF）飞行员的动态战役。",
+    "theaters": {
+      "Singapore2": "新加坡，1942年1月"
+    }
+  },
+  "campaignsRoA.dat": {
+    "title": "* 战斗机",
+    "description": "面向罗马尼亚皇家空军战斗机飞行员的动态战役。",
+    "theaters": {
+      "Crimea41": "克里米亚，1941年",
+      "Crimea42": "克里米亚，1942年",
+      "Kuban42": "库班，1942年",
+      "Stalingrad": "斯大林格勒",
+      "Kuban43": "库班，1943年",
+      "Kubanlate43": "撤出高加索",
+      "Crimea44": "克里米亚，1944年"
+    }
+  },
+  "campaignsRoB.dat": {
+    "title": "* 轰炸机",
+    "description": "面向罗马尼亚皇家空军 He-111 轰炸机飞行员的动态战役。",
+    "theaters": {
+      "Crimea42": "克里米亚，1942年",
+      "Kuban42": "库班，1942年",
+      "Stalingrad": "斯大林格勒",
+      "Kuban43": "库班，1943年",
+      "Kubanlate43": "撤出高加索",
+      "Crimea44": "克里米亚，1944年"
+    }
+  },
+  "campaignsRoS.dat": {
+    "title": "* 斯图卡俯冲轰炸机",
+    "description": "面向罗马尼亚皇家空军斯图卡俯冲轰炸机飞行员的动态战役。",
+    "theaters": {
+      "Crimea41": "克里米亚，1941年",
+      "Crimea42": "克里米亚，1942年",
+      "Kuban42": "库班，1942年",
+      "Stalingrad": "斯大林格勒",
+      "Kuban43": "库班，1943年",
+      "Kubanlate43": "撤出高加索",
+      "Crimea44": "克里米亚，1944年"
+    }
+  },
+  "campaignsRuB.dat": {
+    "title": "* 重型轰炸机",
+    "description": "面向苏联空军 TB-3 重型轰炸机飞行员的动态战役。",
+    "theaters": {
+      "Lvov41H": "利沃夫，1941年",
+      "BarbarossaH": "斯摩棱斯克，1941年",
+      "TyphoonH": "莫斯科，1941—1942年",
+      "Leningrad42": "列宁格勒，1942年"
+    }
+  },
+  "campaignsRuF.dat": {
+    "title": "* 战斗机",
+    "description": "面向苏联红军空军战斗机飞行员的动态战役。",
+    "theaters": {
+      "Lvov41": "利沃夫，1941年",
+      "Barbarossa": "斯摩棱斯克，1941年",
+      "Typhoon": "莫斯科，1941—1942年",
+      "Crimea42": "克里米亚，1942年",
+      "Kuban42": "库班，1942年",
+      "Stalingrad": "斯大林格勒",
+      "Rzhev42": "勒热夫，1942—1943年",
+      "Kuban43": "库班，1943年",
+      "Kursk": "库尔斯克",
+      "Kubanlate43": "解放库班",
+      "Crimea44": "克里米亚，1944年",
+      "Bagration": "斯摩棱斯克，1944年",
+      "Lvov44": "利沃夫，1944年",
+      "Berlin": "柏林，1945年"
+    }
+  },
+  "campaignsRuI.dat": {
+    "title": "* 强击机（列宁格勒方面军）",
+    "description": "面向列宁格勒前线苏联伊尔-2 强击机飞行员的动态战役。",
+    "theaters": {
+      "Leningrad41": "列宁格勒，1941年",
+      "Leningrad42": "列宁格勒，1942年",
+      "Leningrad43": "列宁格勒，1943年",
+      "Leningrad44": "列宁格勒，1944年"
+    }
+  },
+  "campaignsRuL.dat": {
+    "title": "* 战斗机（列宁格勒方面军）",
+    "description": "面向列宁格勒前线苏联战斗机飞行员的动态战役。",
+    "theaters": {
+      "Leningrad41": "列宁格勒，1941年",
+      "Leningrad42": "列宁格勒，1942年",
+      "Leningrad43": "列宁格勒，1943年",
+      "Leningrad44": "列宁格勒，1944年",
+      "Berlin": "柏林，1945年"
+    }
+  },
+  "campaignsRuS.dat": {
+    "title": "* 强击机",
+    "description": "面向苏联空军伊尔-2 强击机飞行员的动态战役。",
+    "theaters": {
+      "Lvov41": "利沃夫，1941年",
+      "Barbarossa": "斯摩棱斯克，1941年",
+      "Typhoon": "莫斯科，1941—1942年",
+      "Crimea42": "克里米亚，1942年",
+      "Kuban42": "库班，1942年",
+      "Stalingrad": "斯大林格勒",
+      "Rzhev42": "勒热夫，1942—1943年",
+      "Kuban43": "库班，1943年",
+      "Kursk": "库尔斯克",
+      "Kubanlate43": "解放库班",
+      "Crimea44": "克里米亚，1944年",
+      "Bagration": "斯摩棱斯克，1944年",
+      "Berlin": "柏林"
+    }
+  },
+  "campaignsSkA.dat": {
+    "title": "* 战斗机",
+    "description": "面向斯洛伐克空军战斗机飞行员的动态战役。",
+    "theaters": {
+      "Kuban42": "库班，1942年",
+      "Kuban43": "库班，1943年",
+      "Kubanlate43": "撤出高加索"
+    }
+  },
+  "campaignsUM1.dat": {
+    "title": "* 美国海军陆战队",
+    "description": "面向太平洋战区美国海军陆战队航空兵飞行员的动态战役。",
+    "theaters": {
+      "Wake": "威克岛，1941年12月",
+      "Midway": "中途岛，1942年6月",
+      "Guadal2": "瓜达尔卡纳尔岛，1942年10月",
+      "Iwo": "硫磺岛，1945年2月",
+      "Chichi": "父岛，1945年3月",
+      "Okinawa": "冲绳，1945年4月"
+    }
+  },
+  "campaignsUN1.dat": {
+    "title": "* 美国海军战斗机",
+    "description": "面向太平洋战区美国海军舰载战斗机飞行员的动态战役。",
+    "theaters": {
+      "CoralSea": "珊瑚海，1942年5月",
+      "Midway": "中途岛，1942年6月",
+      "Guadal1": "瓜达尔卡纳尔岛，1942年8月",
+      "SantaCruz": "圣克鲁斯，1942年10月",
+      "Tarawa": "塔拉瓦，1943年11月",
+      "Marianas2": "马里亚纳群岛，1944年6月",
+      "Palau": "帕劳，1944年9月",
+      "Iwo": "硫磺岛，1945年2月",
+      "Chichi": "父岛，1945年3月",
+      "Okinawa": "冲绳，1945年4月",
+      "Japan1": "日本本土，1945年6月"
+    }
+  },
+  "campaignsUN2.dat": {
+    "title": "* 美国海军轰炸机",
+    "description": "面向太平洋战区美国海军舰载轰炸机飞行员的动态战役。",
+    "theaters": {
+      "CoralSea": "珊瑚海，1942年5月",
+      "Midway": "中途岛，1942年6月",
+      "Guadal1": "瓜达尔卡纳尔岛，1942年8月",
+      "SantaCruz": "圣克鲁斯，1942年10月",
+      "Tarawa": "塔拉瓦，1943年11月",
+      "Palau": "帕劳，1944年9月",
+      "Iwo": "硫磺岛，1945年2月",
+      "Chichi": "父岛，1945年3月",
+      "Okinawa": "冲绳，1945年4月"
+    }
+  },
+  "campaignsUS1.dat": {
+    "title": "* 美国陆军航空队轰炸机",
+    "description": "面向美国陆军航空队轰炸机飞行员的动态战役。",
+    "theaters": {
+      "NewGuinea": "新几内亚，1942年7月"
+    }
+  },
+  "campaignsUSP.dat": {
+    "title": "* 美国陆军航空队战斗机",
+    "description": "面向太平洋战区美国陆军航空队战斗机飞行员的动态战役。",
+    "theaters": {
+      "Hawaii": "珍珠港，1941年12月",
+      "NewGuinea": "新几内亚，1942年7月",
+      "Japan1": "日本本土，1945年6月"
+    }
+  }
+}
