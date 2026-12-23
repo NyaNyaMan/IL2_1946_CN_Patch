@@ -59,7 +59,7 @@ python patcher_cli.py verify --game-dir "/path/to/IL 2 Sturmovik 1946"
 - **内置开源字库与去重打包**：
   - 采用基于 Google **Noto Sans SC**（SIL Open Font License 1.1）静态实例化并按实际码点（`3,076` 字形）裁剪的 Regular / Bold 纯 `glyf` TrueType 字库，兼容原版老式 FreeType 1.x 渲染管线。
   - SFS 打包器支持 SHA-256 内容去重，重打包后 `files.SFS` 仅约 `41.6 MB`（相比未去重方案缩减近 38%）。
-- **暂未修改部分**：语音音频、座舱贴图、联机 `Missions\Net` 及动态战役运行时拼接语句库 `DGen\*Message*.dat` 按约定保持原版。
+- **暂未修改部分**：语音音频、座舱贴图、联机 `Missions\Net` 及动态战役运行时拼接语句库 `DGen\*Message*.dat` 保持原版。
 
 ---
 
